@@ -146,11 +146,6 @@ Filament Email Plugin is translated for:
 - Hungarian <sup><sub>HU</sub></sup>
 - Spanish <sup><sub>ES</sub></sup>
 
-## Credits
-
-- [Rick de Boer](https://github.com/RickDBCN)
-- [Marco Germani](https://github.com/marcogermani87)
-- [All Contributors](../../contributors)
 
 ## License
 
